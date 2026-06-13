@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two Years at G.A. Asghar — Dr. Hamid Fazal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #0f2744;
+            --navy-deep: #091a30;
+            --teal: #1a5f5a;
+            --gold: #c9a84c;
+            --gold-light: #e8d5a3;
+            --gold-pale: #faf4e6;
+            --cream: #faf8f5;
+            --warm: #f5f1ec;
+            --ink: #1a1a1a;
+            --muted: #5a5a5a;
+            --light: #8a8a8a;
+            --white: #ffffff;
+            --border: rgba(0,0,0,0.07);
+
+            --shadow-sm: 0 2px 12px rgba(15,39,68,0.06);
+            --shadow-md: 0 8px 40px rgba(15,39,68,0.10);
+            --shadow-lg: 0 20px 60px rgba(15,39,68,0.14);
+
+            --grad-dark: linear-gradient(135deg, #0f2744 0%, #1a3a52 60%, #1a5f5a 100%);
+            --grad-gold: linear-gradient(135deg, #c9a84c 0%, #e8d5a3 50%, #c9a84c 100%);
+            --grad-hero: linear-gradient(160deg, #0d1f38 0%, #0f2744 50%, #163d38 100%);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--cream);
+            color: var(--ink);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3 { font-family: 'Lora', serif; font-weight: 700; letter-spacing: -0.02em; }
+        h4 { font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; }
+        em { font-style: italic; font-family: 'Lora', serif; }
+
+        /* ── NAV ── */
+        nav {
+            position: fixed; top: 0; width: 100%;
+            background: rgba(250,248,245,0.94);
+            backdrop-filter: blur(18px);
+            z-index: 100;
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 0 5%; height: 68px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nav-home {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.88rem; font-weight: 700;
+            color: var(--navy); text-decoration: none;
+            display: flex; align-items: center; gap: 8px;
+            transition: color 0.2s;
+        }
+        .nav-home:hover { color: var(--gold); }
+        .nav-home::before { content: '←'; color: var(--gold); }
+
+        .nav-title {
+            font-family: 'Lora', serif;
+            font-size: 1rem; font-style: italic;
+            color: var(--muted); font-weight: 400;
+        }
+
+        /* ── HERO ── */
+        .hero {
+            min-height: 100vh;
+            background: var(--grad-hero);
+            display: flex; flex-direction: column;
+            align-items: center; justify-content: center;
+            padding: 9rem 5% 6rem;
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 700px; height: 700px;
+            background: radial-gradient(circle, rgba(26,95,90,0.15) 0%, transparent 65%);
+            top: 40%; left: 60%;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute; inset: 0;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.018) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.018) 1px, transparent 1px);
+            background-size: 50px 50px;
+            pointer-events: none;
+        }
+
+        .hero-eyebrow {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.72rem; font-weight: 700;
+            letter-spacing: 0.22em; text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 1.4rem;
+            position: relative; z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.4rem, 5.5vw, 3.9rem);
+            color: var(--white);
+            line-height: 1.12;
+            margin-bottom: 1rem;
+            position: relative; z-index: 1;
+        }
+
+        .hero h1 em {
+            color: var(--gold-light);
+            display: block;
+            font-size: 0.62em;
+            font-weight: 400;
+            margin-top: 0.4rem;
+        }
+
+        .hero-sub {
+            font-size: 1.05rem;
+            color: rgba(255,255,255,0.55);
+            max-width: 580px;
+            margin: 0 auto 3rem;
+            font-weight: 400;
+            position: relative; z-index: 1;
+            line-height: 1.8;
+        }
+
+        .hero-stats {
+            display: flex; gap: 1px;
+            position: relative; z-index: 1;
+            border: 1px solid rgba(201,168,76,0.2);
+            border-radius: 14px;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+        }
+
+        .hero-stat {
+            padding: 1.4rem 2.2rem;
+            background: rgba(255,255,255,0.04);
+            text-align: center;
+            border-right: 1px solid rgba(201,168,76,0.15);
+            transition: background 0.3s;
+        }
+        .hero-stat:last-child { border-right: none; }
+        .hero-stat:hover { background: rgba(201,168,76,0.07); }
+
+        .hero-stat-num {
+            display: block;
+            font-family: 'Lora', serif;
+            font-size: 1.9rem; font-weight: 700;
+            color: var(--gold-light);
+            line-height: 1;
+            margin-bottom: 0.3rem;
+        }
+
+        .hero-stat-label {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.68rem; font-weight: 700;
+            text-transform: uppercase; letter-spacing: 0.1em;
+            color: rgba(255,255,255,0.4);
+        }
+
+        .scroll-cue {
+            position: absolute; bottom: 2.5rem; left: 50%;
+            transform: translateX(-50%);
+            display: flex; flex-direction: column; align-items: center;
+            gap: 6px; z-index: 1;
+            animation: pulse 2.5s ease-in-out infinite;
+        }
+        .scroll-cue span {
+            font-size: 0.65rem; letter-spacing: 0.15em;
+            text-transform: uppercase; color: rgba(255,255,255,0.3);
+            font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600;
+        }
+        .scroll-line {
+            width: 1px; height: 40px;
+            background: linear-gradient(to bottom, rgba(201,168,76,0.5), transparent);
+        }
+        @keyframes pulse { 0%,100%{opacity:0.5} 50%{opacity:1} }
+
+        /* ── INTRO BAND ── */
+        .intro-band {
+            background: var(--gold-pale);
+            border-top: 3px solid var(--gold);
+            border-bottom: 1px solid rgba(201,168,76,0.2);
+            padding: 2.2rem 5%;
+        }
+        .intro-band-inner {
+            max-width: 860px; margin: 0 auto;
+            font-family: 'Lora', serif;
+            font-size: 1.18rem; font-style: italic;
+            color: var(--navy); line-height: 1.85;
+            text-align: center;
+        }
+        .intro-band-inner strong {
+            font-style: normal;
+            font-weight: 700; color: var(--teal);
+        }
+
+        /* ── PAGE BODY ── */
+        .page-body {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 5rem 5%;
+        }
+
+        .section-label {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.7rem; font-weight: 700;
+            letter-spacing: 0.2em; text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 0.6rem;
+            display: block;
+        }
+
+        .section-title {
+            font-size: 1.9rem;
+            color: var(--navy);
+            margin-bottom: 0.5rem;
+            line-height: 1.2;
+        }
+
+        .section-rule {
+            width: 40px; height: 3px;
+            background: var(--grad-gold);
+            border-radius: 2px;
+            margin-bottom: 2.5rem;
+        }
+
+        /* ── STORY BLOCKS ── */
+        .story-block {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 3rem;
+            margin-bottom: 5rem;
+            align-items: start;
+        }
+
+        .story-block.reverse {
+            grid-template-columns: 2fr 1fr;
+        }
+        .story-block.reverse .story-aside { order: 2; }
+        .story-block.reverse .story-main { order: 1; }
+
+        .story-main p {
+            font-size: 1.05rem;
+            color: var(--muted);
+            line-height: 1.9;
+            margin-bottom: 1.2rem;
+            text-align: justify;
+        }
+        .story-main p:last-child { margin-bottom: 0; }
+
+        /* ── ASIDE CARDS ── */
+        .aside-card {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 1.8rem;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border);
+            position: sticky;
+            top: 90px;
+        }
+
+        .aside-card .card-eyebrow {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.65rem; font-weight: 700;
+            letter-spacing: 0.18em; text-transform: uppercase;
+            color: var(--gold); margin-bottom: 0.8rem;
+        }
+
+        .aside-card h4 {
+            font-size: 1.05rem;
+            color: var(--navy);
+            margin-bottom: 0.5rem;
+            line-height: 1.3;
+        }
+
+        .aside-card p {
+            font-size: 0.88rem;
+            color: var(--muted);
+            line-height: 1.7;
+        }
+
+        .aside-card .divider {
+            height: 1px;
+            background: var(--border);
+            margin: 1.2rem 0;
+        }
+
+        .aside-tag {
+            display: inline-block;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.7rem; font-weight: 700;
+            letter-spacing: 0.06em; text-transform: uppercase;
+            padding: 0.2rem 0.75rem;
+            border-radius: 20px;
+            margin: 0.2rem 0.2rem 0 0;
+        }
+        .aside-tag.teal {
+            background: rgba(26,95,90,0.08);
+            color: var(--teal);
+            border: 1px solid rgba(26,95,90,0.15);
+        }
+        .aside-tag.navy {
+            background: rgba(15,39,68,0.07);
+            color: var(--navy);
+            border: 1px solid rgba(15,39,68,0.12);
+        }
+        .aside-tag.gold {
+            background: rgba(201,168,76,0.1);
+            color: #7a5e1a;
+            border: 1px solid rgba(201,168,76,0.25);
+        }
+
+        /* ── PULLQUOTE ── */
+        .pullquote {
+            border-left: 4px solid var(--gold);
+            padding: 1.5rem 2rem;
+            margin: 2rem 0;
+            background: var(--gold-pale);
+            border-radius: 0 12px 12px 0;
+        }
+
+        .pullquote p {
+            font-family: 'Lora', serif;
+            font-size: 1.15rem;
+            font-style: italic;
+            color: var(--navy);
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        /* ── DUAL ROLE SECTION ── */
+        .dual-section {
+            background: var(--grad-dark);
+            border-radius: 24px;
+            padding: 4rem;
+            margin: 4rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .dual-section::before {
+            content: '';
+            position: absolute; inset: 0;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.015) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.015) 1px, transparent 1px);
+            background-size: 45px 45px;
+            pointer-events: none;
+        }
+
+        .dual-section .section-label { color: var(--gold); }
+
+        .dual-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-top: 2.5rem;
+        }
+
+        .dual-card {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 16px;
+            padding: 2rem;
+            position: relative;
+        }
+
+        .dual-card-label {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.65rem; font-weight: 700;
+            letter-spacing: 0.18em; text-transform: uppercase;
+            margin-bottom: 0.8rem;
+        }
+
+        .dual-card-label.morning { color: #f9c74f; }
+        .dual-card-label.evening { color: #90e0ef; }
+
+        .dual-card h4 {
+            font-size: 1.05rem;
+            color: var(--white);
+            margin-bottom: 0.6rem;
+            font-family: 'Lora', serif;
+            font-weight: 600;
+        }
+
+        .dual-card p {
+            font-size: 0.88rem;
+            color: rgba(255,255,255,0.58);
+            line-height: 1.75;
+        }
+
+        .dual-card .time-badge {
+            display: inline-block;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.7rem; font-weight: 700;
+            padding: 0.2rem 0.8rem;
+            border-radius: 20px;
+            margin-bottom: 1rem;
+        }
+        .time-badge.morning {
+            background: rgba(249,199,79,0.12);
+            color: #f9c74f;
+            border: 1px solid rgba(249,199,79,0.25);
+        }
+        .time-badge.evening {
+            background: rgba(144,224,239,0.1);
+            color: #90e0ef;
+            border: 1px solid rgba(144,224,239,0.2);
+        }
+
+        /* ── OPD FLOW ── */
+        .opd-flow {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border);
+            margin: 4rem 0;
+        }
+
+        .flow-steps {
+            display: flex;
+            align-items: stretch;
+            gap: 0;
+            margin-top: 2.5rem;
+            position: relative;
+        }
+
+        .flow-step {
+            flex: 1;
+            text-align: center;
+            padding: 1.5rem 1rem;
+            position: relative;
+        }
+
+        .flow-step::after {
+            content: '→';
+            position: absolute;
+            right: -10px; top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.2rem;
+            color: var(--gold);
+            z-index: 1;
+        }
+        .flow-step:last-child::after { display: none; }
+
+        .flow-num {
+            width: 44px; height: 44px;
+            background: var(--grad-dark);
+            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-family: 'Lora', serif;
+            font-size: 1.1rem; font-weight: 700;
+            color: var(--gold-light);
+            margin: 0 auto 1rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .flow-step h4 {
+            font-size: 0.88rem;
+            color: var(--navy);
+            margin-bottom: 0.4rem;
+        }
+
+        .flow-step p {
+            font-size: 0.8rem;
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        /* ── MENTOR CARD ── */
+        .mentor-feature {
+            background: var(--navy);
+            border-radius: 20px;
+            padding: 3.5rem;
+            margin: 4rem 0;
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 2.5rem;
+            align-items: center;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mentor-feature::before {
+            content: '';
+            position: absolute;
+            top: -60px; right: -60px;
+            width: 250px; height: 250px;
+            background: radial-gradient(circle, rgba(26,95,90,0.2) 0%, transparent 70%);
+        }
+
+        .mentor-monogram {
+            width: 88px; height: 88px;
+            background: rgba(201,168,76,0.1);
+            border: 2px solid rgba(201,168,76,0.3);
+            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-family: 'Lora', serif;
+            font-size: 1.8rem; font-weight: 700;
+            color: var(--gold-light);
+            flex-shrink: 0;
+        }
+
+        .mentor-feature .eyebrow {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.68rem; font-weight: 700;
+            letter-spacing: 0.18em; text-transform: uppercase;
+            color: var(--gold); margin-bottom: 0.5rem;
+        }
+
+        .mentor-feature h3 {
+            font-size: 1.7rem;
+            color: var(--white);
+            margin-bottom: 0.4rem;
+        }
+
+        .mentor-feature .mentor-title-text {
+            font-size: 0.88rem;
+            color: rgba(255,255,255,0.45);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 600;
+            margin-bottom: 1.2rem;
+            letter-spacing: 0.02em;
+        }
+
+        .mentor-feature p {
+            font-size: 0.95rem;
+            color: rgba(255,255,255,0.65);
+            line-height: 1.8;
+            max-width: 580px;
+        }
+
+        .mentor-feature p strong {
+            color: var(--gold-light);
+            font-weight: 600;
+        }
+
+        /* ── LEGACY BAND ── */
+        .legacy-band {
+            background: var(--warm);
+            border-radius: 20px;
+            padding: 3.5rem;
+            margin: 4rem 0;
+            border-left: 5px solid var(--teal);
+        }
+
+        .legacy-band .section-label { color: var(--teal); }
+        .legacy-band .section-title { font-size: 1.6rem; }
+
+        .legacy-band p {
+            font-size: 1.05rem;
+            color: var(--muted);
+            line-height: 1.9;
+            margin-top: 1.5rem;
+            text-align: justify;
+        }
+
+        /* ── CLOSING ── */
+        .closing-band {
+            background: var(--warm);
+            border-top: 1px solid var(--border);
+            padding: 4rem 5%;
+            text-align: center;
+        }
+
+        .closing-band h2 {
+            font-size: 1.8rem;
+            color: var(--navy);
+            margin-bottom: 1rem;
+        }
+
+        .closing-band p {
+            max-width: 640px;
+            margin: 0 auto 2rem;
+            color: var(--muted);
+            font-size: 1rem;
+            line-height: 1.8;
+        }
+
+        .portfolio-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .pill-link {
+            display: inline-flex; align-items: center; gap: 6px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.82rem; font-weight: 700;
+            padding: 0.65rem 1.4rem;
+            border-radius: 30px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            letter-spacing: 0.02em;
+        }
+
+        .pill-link.dark {
+            background: var(--navy);
+            color: var(--white);
+            box-shadow: 0 4px 15px rgba(15,39,68,0.2);
+        }
+        .pill-link.dark:hover { background: var(--navy-deep); transform: translateY(-2px); box-shadow: 0 8px 25px rgba(15,39,68,0.3); }
+
+        .pill-link.outline {
+            background: transparent;
+            color: var(--navy);
+            border: 2px solid var(--navy);
+        }
+        .pill-link.outline:hover { background: var(--navy); color: var(--white); transform: translateY(-2px); }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--light);
+            font-size: 0.82rem;
+            border-top: 1px solid var(--border);
+        }
+        footer a { color: var(--teal); text-decoration: none; }
+        footer a:hover { color: var(--gold); }
+
+        /* ── FADE ── */
+        .fade-up {
+            opacity: 0; transform: translateY(24px);
+            transition: opacity 0.65s ease, transform 0.65s ease;
+        }
+        .fade-up.visible { opacity: 1; transform: none; }
+
+        /* ── RESPONSIVE ── */
+        @media (max-width: 768px) {
+            .story-block, .story-block.reverse { grid-template-columns: 1fr; }
+            .story-block.reverse .story-aside,
+            .story-block.reverse .story-main { order: unset; }
+            .aside-card { position: static; }
+            .dual-grid { grid-template-columns: 1fr; }
+            .flow-steps { flex-direction: column; }
+            .flow-step::after { content: '↓'; right: auto; left: 50%; top: auto; bottom: -14px; transform: translateX(-50%); }
+            .hero-stats { flex-direction: column; border-radius: 12px; }
+            .hero-stat { border-right: none; border-bottom: 1px solid rgba(201,168,76,0.15); }
+            .hero-stat:last-child { border-bottom: none; }
+            .mentor-feature { grid-template-columns: 1fr; text-align: center; }
+            .mentor-monogram { margin: 0 auto; }
+            .dual-section, .opd-flow, .legacy-band { padding: 2.5rem 1.8rem; }
+            .page-body { padding: 3.5rem 5%; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+    <a href="https://hamidfazal.github.io/" class="nav-home">Dr. Hamid Fazal</a>
+    <span class="nav-title">Two Years at G.A. Asghar</span>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <p class="hero-eyebrow">A Career Chapter · Karachi, Pakistan</p>
+    <h1>
+        Two Years at G.A. Asghar
+        <em>Institute of Psychiatry & Behavioural Sciences</em>
+    </h1>
+    <p class="hero-sub">
+        Where I sat beside one of Pakistan's finest psychiatrists every evening and watched, session by session, how mastery is actually practised.
+    </p>
+    <div class="hero-stats">
+        <div class="hero-stat">
+            <span class="hero-stat-num">2</span>
+            <span class="hero-stat-label">Years of Service</span>
+        </div>
+        <div class="hero-stat">
+            <span class="hero-stat-num">Oct '21</span>
+            <span class="hero-stat-label">Joined</span>
+        </div>
+        <div class="hero-stat">
+            <span class="hero-stat-num">2</span>
+            <span class="hero-stat-label">Roles Simultaneously</span>
+        </div>
+        <div class="hero-stat">
+            <span class="hero-stat-num">Pakistan</span>
+            <span class="hero-stat-label">Patients From Across</span>
+        </div>
+    </div>
+    <div class="scroll-cue">
+        <span>Read the story</span>
+        <div class="scroll-line"></div>
+    </div>
+</div>
+
+<!-- INTRO BAND -->
+<div class="intro-band">
+    <p class="intro-band-inner">
+        From October 2021 to the end of 2023, I served as <strong>Medical Officer</strong> at the G.A. Asghar Institute of Psychiatry & Behavioural Sciences — caring for admitted patients and working alongside <strong>Professor Nadeem Iqbal</strong> in his OPD. It was an education that no formal course could replicate: watching a master clinician at work, every single evening.
+    </p>
+</div>
+
+<!-- PAGE BODY -->
+<div class="page-body">
+
+    <!-- THE INSTITUTE -->
+    <div class="story-block fade-up">
+        <div class="story-aside">
+            <div class="aside-card">
+                <p class="card-eyebrow">The Institution</p>
+                <h4>G.A. Asghar Institute of Psychiatry & Behavioural Sciences</h4>
+                <p>One of Karachi's established centres for psychiatric care and behavioural health — serving a patient population that travels from across Pakistan, including significant numbers from Balochistan, seeking specialist consultation.</p>
+                <div class="divider"></div>
+                <span class="aside-tag teal">Psychiatry</span>
+                <span class="aside-tag navy">Behavioural Sciences</span>
+                <span class="aside-tag gold">Inpatient & OPD</span>
+            </div>
+        </div>
+        <div class="story-main">
+            <span class="section-label">October 2021</span>
+            <h2 class="section-title">Joining G.A. Asghar — <em>A New Kind of School</em></h2>
+            <div class="section-rule"></div>
+            <p>
+                By October 2021, I was already well into my tenure at <strong>SSWAB Trust Kidney Care</strong>, managing a demanding morning schedule in nephrology and chronic disease OPD. But the instinct to keep learning — to never let one speciality become the boundary of one's clinical world — led me to G.A. Asghar Institute of Psychiatry & Behavioural Sciences in the evenings.
+            </p>
+            <p>
+                My role there was twofold: as <strong>Medical Officer</strong>, I was responsible for all admitted inpatients on the ward — their day-to-day clinical management, monitoring, and care. And in the evenings, I worked directly in the OPD of <strong>Professor Nadeem Iqbal</strong>, one of Pakistan's most respected and sought-after psychiatrists.
+            </p>
+            <p>
+                What followed across the next two years was one of the most quietly transformative learning experiences of my career — not through lectures or textbooks, but through the daily, living practice of psychiatry at the highest level.
+            </p>
+        </div>
+    </div>
+
+    <!-- DUAL ROLE SECTION -->
+    <div class="dual-section fade-up">
+        <span class="section-label">The Shape of My Days</span>
+        <h2 class="section-title" style="color:white;">Morning and Evening — <em style="color:var(--gold-light);">Two Institutions, One Doctor</em></h2>
+        <div class="section-rule"></div>
+        <p style="color:rgba(255,255,255,0.55); font-size:1rem; max-width:680px; line-height:1.85; margin-bottom:0.5rem;">
+            For two years I held both positions simultaneously — the mornings belonged to nephrology and metabolic medicine at SSWAB Trust; the evenings belonged to psychiatry at G.A. Asghar. It was a demanding rhythm, but one that built a breadth of clinical perspective few physicians carry.
+        </p>
+        <div class="dual-grid">
+            <div class="dual-card">
+                <span class="time-badge morning">☀ Mornings</span>
+                <h4>SSWAB Trust Kidney Care</h4>
+                <p class="dual-card-label morning">Nephrology · Chronic Disease OPD</p>
+                <p>Managing the OPD for Diabetes, Hypertension, and Chronic Kidney Disease — a high-volume, high-complexity environment where metabolic medicine was the daily language.</p>
+            </div>
+            <div class="dual-card">
+                <span class="time-badge evening">🌙 Evenings</span>
+                <h4>G.A. Asghar Institute</h4>
+                <p class="dual-card-label evening">Psychiatry · Inpatient Ward & OPD</p>
+                <p>Caring for admitted psychiatric patients and assisting Professor Nadeem Iqbal in his OPD — where the clinical language shifted entirely, and a different kind of attentiveness was required.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- OPD FLOW -->
+    <div class="opd-flow fade-up">
+        <span class="section-label">The OPD Process</span>
+        <h2 class="section-title">How the <em>Learning Happened</em></h2>
+        <div class="section-rule"></div>
+        <p style="font-size:1.02rem; color:var(--muted); line-height:1.85; max-width:700px;">
+            The structure of Professor Nadeem Iqbal's OPD was itself an education. Patients came from across Pakistan — many travelling from Balochistan specifically to be seen by him. My role within that process gave me an exceptional vantage point.
+        </p>
+        <div class="flow-steps">
+            <div class="flow-step">
+                <div class="flow-num">1</div>
+                <h4>Patient Arrives</h4>
+                <p>From across Pakistan — many from Balochistan — carrying complex, often long-standing psychiatric presentations.</p>
+            </div>
+            <div class="flow-step">
+                <div class="flow-num">2</div>
+                <h4>My Initial Assessment</h4>
+                <p>I would take a full history, assess the presentation, form an initial clinical impression, and document comprehensively before the consultant review.</p>
+            </div>
+            <div class="flow-step">
+                <div class="flow-num">3</div>
+                <h4>Professor Nadeem Iqbal Reviews</h4>
+                <p>The patient would then see Professor Nadeem Iqbal — where diagnosis was refined, treatment was decided, and prescriptions were made.</p>
+            </div>
+            <div class="flow-step">
+                <div class="flow-num">4</div>
+                <h4>The Learning Moment</h4>
+                <p>Comparing my own assessment to the master's decision — session after session — was the real classroom. I watched how illness evolves, and how it is treated at the highest level.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- PROFESSOR NADEEM -->
+    <div class="mentor-feature fade-up">
+        <div class="mentor-monogram">NI</div>
+        <div>
+            <p class="eyebrow">The Mentor</p>
+            <h3>Professor Nadeem Iqbal</h3>
+            <p class="mentor-title-text">Senior Consultant Psychiatrist · G.A. Asghar Institute of Psychiatry & Behavioural Sciences</p>
+            <p>
+                Professor Nadeem Iqbal is among Pakistan's most distinguished senior psychiatrists — a clinician whose OPD draws patients from every corner of the country, including long journeys from Balochistan, because his reputation for precision, depth, and clinical wisdom is simply unmatched. Working alongside him every evening for two years was a privilege I do not take lightly. <strong>I watched how he listened, how he diagnosed, how he prescribed</strong> — and the gap between my initial assessments and his final decisions became, session by session, my greatest teacher. By the time I left G.A. Asghar, that gap had narrowed considerably.
+            </p>
+        </div>
+    </div>
+
+    <!-- WHAT I LEARNED -->
+    <div class="story-block reverse fade-up">
+        <div class="story-main">
+            <span class="section-label">Clinical Formation</span>
+            <h2 class="section-title">What Watching a Master <em>Every Evening Teaches</em></h2>
+            <div class="section-rule"></div>
+            <p>
+                Psychiatry, more than perhaps any other discipline, lives in the space between what a patient says and what is actually happening. Sitting in Professor Nadeem Iqbal's OPD — seeing how he moved through a consultation, how he listened for what was not being said, how he tracked the evolution of an illness across months — refined something in me that no examination syllabus could.
+            </p>
+            <p>
+                I learned how psychiatric illnesses evolve — not just their acute presentations but their trajectories, their relapses, their recoveries. I watched how complex presentations are carefully unpacked and how prescribing decisions are made with nuance, adjusting not just for diagnosis but for the individual in front of you. And because patients came from as far as Balochistan, I encountered a breadth of clinical diversity — different cultural contexts, different illness narratives, different degrees of chronicity — that broadened my clinical thinking considerably.
+            </p>
+            <div class="pullquote">
+                <p>Two years of evening OPD sessions with Professor Nadeem Iqbal were worth more than any textbook. I was not just assisting — <em>I was being shaped as a clinician, one consultation at a time.</em></p>
+            </div>
+            <p>
+                The inpatient ward work added a different dimension — the close, sustained clinical relationship with admitted patients, tracking their progress day by day, adjusting care, and understanding the full arc of psychiatric treatment rather than only the outpatient snapshot.
+            </p>
+        </div>
+        <div class="story-aside">
+            <div class="aside-card">
+                <p class="card-eyebrow">What I Gained</p>
+                <h4>Skills Deepened at G.A. Asghar</h4>
+                <div class="divider"></div>
+                <p>Psychiatric illness trajectory mapping</p>
+                <div class="divider"></div>
+                <p>Complex psychopharmacology — observing master-level prescribing decisions</p>
+                <div class="divider"></div>
+                <p>Inpatient psychiatric ward management</p>
+                <div class="divider"></div>
+                <p>Cultural breadth — patients from across Pakistan including Balochistan</p>
+                <div class="divider"></div>
+                <p>Clinical assessment under a senior consultant's review — the discipline of being accountable for your impression</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- LEGACY -->
+    <div class="legacy-band fade-up">
+        <span class="section-label">The Lasting Impact</span>
+        <h2 class="section-title">How G.A. Asghar <em>Prepared Me for What Came Next</em></h2>
+        <div class="section-rule"></div>
+        <p>
+            When I joined the <strong>Karwan-e-Hayat Community Outreach Program</strong> in 2025 — taking mobile medical camps into Karachi's most underserved communities — I encountered complex mental health presentations regularly, often without specialist backup, often in difficult field conditions. It was the clinical depth I had built at G.A. Asghar that allowed me to handle those cases with confidence.
+        </p>
+        <p>
+            The ability to recognise a complex psychiatric presentation early, to understand how it might evolve, to make a sound prescribing decision independently — these were not skills I developed in the field. They were skills I had been quietly building across two years of evenings at G.A. Asghar, beside one of Pakistan's finest psychiatrists. That learning came forward with me, and it continues to serve every patient I see in community outreach today.
+        </p>
+    </div>
+
+</div>
+
+<!-- CLOSING -->
+<div class="closing-band">
+    <h2>End of 2023 — <em>A Chapter That Gave Generously</em></h2>
+    <p>
+        By the end of 2023, the expansion of services at SSWAB Trust required more of my mornings — and gradually more of my time altogether. I left G.A. Asghar on good terms, carrying with me two years of learning that continues to shape how I practise psychiatry in the field today.
+    </p>
+    <div class="portfolio-links">
+        <a href="https://hamidfazal.github.io/" class="pill-link dark">← Back to Portfolio</a>
+        <a href="https://hamidfazal.github.io/SSWAB-Trust-Kidney-Care/" class="pill-link outline">SSWAB Kidney Care →</a>
+        <a href="https://hamidfazal.github.io/community-outreach-/" class="pill-link outline">Community Outreach →</a>
+        <a href="https://hamidfazal.github.io/IBS/" class="pill-link outline">IBS Chapter →</a>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Dr. Hamid Fazal · <a href="https://hamidfazal.github.io">hamidfazal.github.io</a></p>
+</footer>
+
+<script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry, i) => {
+            if (entry.isIntersecting) {
+                setTimeout(() => entry.target.classList.add('visible'), i * 80);
+            }
+        });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
+
